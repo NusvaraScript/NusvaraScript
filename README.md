@@ -16,7 +16,7 @@
 nusvaa@arch ~ $ neofetch
 --------------------------------------------
 role      : full-stack developer (student)
-base      : Surabaya, Indonesia
+base      : Malang, Indonesia
 os        : Arch Linux (btw)
 editor    : Neovim
 working   : academic & full-stack projects
